@@ -1,11 +1,4 @@
+# Python virtual environment
 myvenv/
-__pycache__/
 *.pyc
-.DS_Store
-.env
-.vscode/
-.idea/
-logs/
-*.log
-data/
-output/
+__pycache__/
